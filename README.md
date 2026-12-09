@@ -104,19 +104,3 @@ Volume bernama `inventra_data` dipasang pada `/app/data`; SQLite memakai `/app/d
 Endpoint tersedia di `/api/health`, `/api/dashboard`, `/api/items`, `/api/categories`, dan `/api/loans`. Perubahan data menggunakan POST, PUT, atau DELETE. API mengembalikan `{ "data": ... }` saat berhasil dan `{ "error": "..." }` saat gagal.
 
 Versi MVP ini belum memiliki login dan hak akses. Gunakan untuk demonstrasi pada jaringan tepercaya. Barang yang sudah memiliki riwayat peminjaman tidak dapat dihapus agar riwayat tetap utuh.
-
-## Dokumentasi
-
-- [Arsitektur](docs/architecture.md)
-- [Progres dan rancangan presentasi](docs/progress.md)
-- [Pengujian](docs/testing.md)
-
-## Anggota kelompok
-
-| Nama | NPM | Peran |
-| --- | --- | --- |
-| [Nama anggota 1] | [NPM] | [Peran] |
-| [Nama anggota 2] | [NPM] | [Peran] |
-| [Nama anggota 3] | [NPM] | [Peran] |
-
-URL repositori GitHub: [github.com/fathirbrb/Inventra](https://github.com/fathirbrb/Inventra).
