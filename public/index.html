@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143d36">
+  <title>Inventra — Manajemen Inventaris</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-icon">I</span><div><strong>Inventra</strong><small>Manajemen Inventaris</small></div></div>
+      <nav aria-label="Navigasi utama">
+        <button class="nav active" data-view="dashboard">◫ <span>Dasbor</span></button>
+        <button class="nav" data-view="items">▤ <span>Barang</span></button>
+        <button class="nav" data-view="categories">▦ <span>Kategori</span></button>
+        <button class="nav" data-view="loans">⇄ <span>Peminjaman</span></button>
+      </nav>
+      <div class="sidebar-foot">Inventra · Organisasi Mahasiswa</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="menu-button" id="menu-button" aria-label="Buka menu">☰</button><div class="topbar-label">Sistem Informasi Manajemen Inventaris Barang</div><span class="status-pill"><span class="status-dot"></span> Sistem aktif</span></header>
+      <div class="content">
+        <section id="dashboard" class="view active">
+          <div class="heading"><div><p class="eyebrow">RINGKASAN INVENTARIS</p><h1>Dasbor</h1><p>Pantau barang dan aktivitas peminjaman organisasi.</p></div><button class="primary" data-action="new-item">+ Tambah Barang</button></div>
+          <div class="stats" id="stats"><div class="loading">Memuat ringkasan...</div></div>
+          <div class="panel"><div class="panel-heading"><div><h2>Aktivitas Terbaru</h2><p>Riwayat peminjaman terkini</p></div><button class="link-button" data-view="loans">Lihat semua →</button></div><div id="recent-loans" class="table-wrap"><div class="loading">Memuat aktivitas...</div></div></div>
+        </section>
+        <section id="items" class="view">
+          <div class="heading"><div><p class="eyebrow">DATA INVENTARIS</p><h1>Barang</h1><p>Kelola stok dan kondisi setiap barang.</p></div><button class="primary" data-action="new-item">+ Tambah Barang</button></div>
+          <div class="panel"><div class="toolbar"><input id="search" type="search" placeholder="Cari nama, kode, atau lokasi..." aria-label="Cari barang"><select id="filter-category" aria-label="Filter kategori"><option value="">Semua kategori</option></select><select id="filter-condition" aria-label="Filter kondisi"><option value="">Semua kondisi</option><option>Baik</option><option>Perlu Perbaikan</option><option>Rusak</option></select></div><div id="items-table" class="table-wrap"><div class="loading">Memuat barang...</div></div></div>
+        </section>
+        <section id="categories" class="view">
+          <div class="heading"><div><p class="eyebrow">PENGELOMPOKAN</p><h1>Kategori</h1><p>Atur kelompok barang inventaris.</p></div><button class="primary" data-action="new-category">+ Tambah Kategori</button></div>
+          <div class="panel"><div id="categories-table" class="table-wrap"><div class="loading">Memuat kategori...</div></div></div>
+        </section>
+        <section id="loans" class="view">
+          <div class="heading"><div><p class="eyebrow">SIRKULASI BARANG</p><h1>Peminjaman</h1><p>Catat barang keluar dan pengembaliannya.</p></div><button class="primary" data-action="new-loan">+ Catat Peminjaman</button></div>
+          <div class="panel"><div id="loans-table" class="table-wrap"><div class="loading">Memuat peminjaman...</div></div></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <dialog id="form-dialog"><form id="form" novalidate><div class="dialog-head"><div><p class="eyebrow">INVENTRA</p><h2 id="dialog-title">Formulir</h2></div><button type="button" class="icon-button" id="close-dialog" aria-label="Tutup">×</button></div><div id="form-fields" class="form-fields"></div><div class="dialog-actions"><button type="button" class="secondary" id="cancel-dialog">Batal</button><button type="submit" class="primary" id="submit-button">Simpan</button></div></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
