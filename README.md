@@ -119,4 +119,4 @@ Versi MVP ini belum memiliki login dan hak akses. Gunakan untuk demonstrasi pada
 | [Nama anggota 2] | [NPM] | [Peran] |
 | [Nama anggota 3] | [NPM] | [Peran] |
 
-URL repositori GitHub: **[isi setelah repositori dibuat]**.
+URL repositori GitHub: [github.com/fathirbrb/Inventra](https://github.com/fathirbrb/Inventra).

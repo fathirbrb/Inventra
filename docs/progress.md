@@ -14,7 +14,7 @@ Dasbor menampilkan statistik dari SQLite; pengguna dapat mengelola kategori dan 
 
 ## Struktur repositori GitHub
 
-`public/` berisi antarmuka, `src/` server dan API, `test/` pengujian, `docs/` dokumentasi, sedangkan `Dockerfile` dan `compose.yaml` menyiapkan kontainer tunggal. `pnpm-lock.yaml` mengunci dependensi. Berkas basis data di `data/` tidak dilacak Git.
+Repositori tujuan: [github.com/fathirbrb/Inventra](https://github.com/fathirbrb/Inventra). `public/` berisi antarmuka, `src/` server dan API, `test/` pengujian, `docs/` dokumentasi, sedangkan `Dockerfile` dan `compose.yaml` menyiapkan kontainer tunggal. `pnpm-lock.yaml` mengunci dependensi. Berkas basis data di `data/` tidak dilacak Git.
 
 ## Status implementasi
 
